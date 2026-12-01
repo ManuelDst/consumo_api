@@ -1,10 +1,11 @@
-package it.pokedex;
+
 
 import java.util.Optional;
 import java.util.Scanner;
 
+public class main {
 
-public main(){
+    public static void main(String[] args) {
         try (Scanner in = new Scanner(System.in)) {
             PokemonDao dao = new PokemonDao("pokemon.db");
             PokeApiClient api = new PokeApiClient();
